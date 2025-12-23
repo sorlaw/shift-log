@@ -4,8 +4,6 @@
 
 **Shift Log** adalah aplikasi web modern yang dirancang khusus untuk UMKM dan bisnis yang memiliki sistem kerja shift (seperti warung, laundry, cafe, atau retail). Aplikasi ini mengubah proses *handover* (operan shift) yang manual dan berantakan menjadi sistem digital yang rapi, transparan, dan aman.
 
-![Shift Log Preview](https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?auto=format&fit=crop&q=80&w=1000)
-
 ## 🌟 Masalah & Solusi
 
 **Masalah:**
